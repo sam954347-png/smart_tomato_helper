@@ -1,0 +1,41 @@
+# Dataset images (too large for GitHub)
+data/Tomato Dataset/
+data/tomato_soil_data.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files
+models/*.h5
+models/*.pkl
+models/*.joblib
+models/
+*.h5
+*.pkl
+*.joblib
+
+# Logs and local debug output
+*.log
+cert_err.txt
+cols.txt
+final_train_log.txt
+out.txt
+smart_tomato_helper_source*
+
+# PDF files
+*.pdf
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
